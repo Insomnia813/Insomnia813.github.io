@@ -96,7 +96,7 @@ redirect_from:
   <p class="pub-meta"><strong>Yu-er Gao</strong>, X. Zhang, Y. Su, J. Wang, Q. Yang, W. Bai, S. Yang</p>
   <p class="pub-meta">Frontiers in Neurorobotics, 2022 · <a href="https://doi.org/10.3389/fnbot.2022.982505">Paper / DOI</a></p>
 </article>
-  <h3 class="group">Manuscripts under review</h3>
+  <h3 class="group">Submitted manuscripts and manuscripts under review</h3>
   <article class="publication" id="tase">
   <h4>Acquisition-Aware Control Allocation for Close-Range ROV Visual Inspection</h4>
   <p class="pub-meta"><strong>Yuer Gao</strong>, T. Xu, Q. Liu, Y. Cai</p>
@@ -111,6 +111,11 @@ redirect_from:
   <h4>CoralPlan: Observation Skill Selection and Execution for Underwater Robotic Inspection</h4>
   <p class="pub-meta"><strong>Yuer Gao</strong>, Y. Zhao, Y. Cai</p>
   <p class="pub-meta">IEEE Robotics and Automation Letters · Under review</p>
+</article>
+  <article class="publication" id="tmech">
+  <h4>A Building-Block Heterogeneous Continuum Robot with Task-Oriented Reconfiguration for Daily Assistance</h4>
+  <p class="pub-meta"><strong>Yuer Gao</strong> (second author)</p>
+  <p class="pub-meta">IEEE/ASME Transactions on Mechatronics (TMECH) · Regular paper · Submitted, 2026</p>
 </article>
   <h3 class="group">Co-authored publications</h3>
   <article class="publication" id="gripper">
