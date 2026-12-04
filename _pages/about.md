@@ -16,8 +16,8 @@ redirect_from:
     <p class="subtitle">Robotics, Perception and Autonomy</p>
     <p class="affiliation">Ph.D. Candidate, HKUST (Guangzhou)<br>Visiting HKUST, Hong Kong</p>
     <p class="tagline">Capturing reliable information in uncertain physical environments to inform embodied intelligence.</p>
-    <div class="links"><a href="mailto:yuergao299@gmail.com">Email</a> <a href="https://scholar.google.com/citations?user=PwHsHYgAAAAJ">Google Scholar</a> <a href="https://github.com/Insomnia813">GitHub</a> <a href="/CV.pdf">CV</a> <a href="https://orcid.org/0000-0001-8004-123X">ORCID</a> <a href="https://www.linkedin.com/in/yuer-gao-a91938431">LinkedIn</a> <a href="https://www.researchgate.net/profile/Yuer-Gao?ev=hdr_xprf">ResearchGate</a></div>
-    <p class="availability">Open to postdoctoral opportunities in 2027.</p>
+    <div class="links"><a href="mailto:yuergao299@gmail.com">Email</a> <a href="https://scholar.google.com/citations?user=PwHsHYgAAAAJ">Google Scholar</a> <a href="https://github.com/Insomnia813">GitHub</a> <a href="/CV.pdf">CV</a> <a href="https://orcid.org/0000-0001-8004-123X">ORCID</a> <a href="https://www.linkedin.com/in/yuer-gao-a91938431">LinkedIn</a> <a href="https://www.researchgate.net/profile/Yuer-Gao">ResearchGate</a></div>
+    <p class="availability">Open to postdoctoral and industry research positions from 2027.</p>
   </div>
   <img class="portrait" src="/images/profile.jpg" alt="Portrait of Yuer Gao">
 </header>
@@ -37,9 +37,9 @@ redirect_from:
   <h2>News</h2>
   <ul class="news">
     <li><time datetime="2026-11">Nov 2026</time><span>Revised manuscript submitted to IEEE Journal of Oceanic Engineering.</span></li>
+    <li><time datetime="2026-09">Sep 2026</time><span>Our work on multi-view 3D anchoring appeared in the September issue of <a href="https://doi.org/10.1016/j.oceaneng.2026.127297">Ocean Engineering</a>.</span></li>
     <li><time datetime="2026-08">Aug 2026</time><span>Began a visiting research period at HKUST, Hong Kong.</span></li>
-    <li><time datetime="2026">2026</time><span>Our work on multi-view 3D anchoring was published in <a href="https://doi.org/10.1016/j.oceaneng.2026.127297">Ocean Engineering</a>.</span></li>
-    <li><time datetime="2026">2026</time><span>Presented our underwater pose estimation work at ICRA in Vienna.</span></li>
+    <li><time datetime="2026-06">Jun 2026</time><span>Presented our underwater pose estimation work at ICRA in Vienna.</span></li>
   </ul>
 </section>
 
@@ -73,7 +73,7 @@ redirect_from:
   <article class="publication" id="oe">
   <h4>A Vision-Based Operator-Guided Framework for Close-Range ROV Inspection of Coral Colonies via Multi-View 3D Anchoring</h4>
   <p class="pub-meta"><strong>Yuer Gao</strong>, J. Luo, Y. Cai</p>
-  <p class="pub-meta">Ocean Engineering, 2026 · <a href="https://doi.org/10.1016/j.oceaneng.2026.127297">Paper / DOI</a></p>
+  <p class="pub-meta">Ocean Engineering, 365 (Part 3), 127297, 2026 · <a href="https://doi.org/10.1016/j.oceaneng.2026.127297">Paper / DOI</a></p>
 </article>
   <article class="publication" id="ral">
   <h4>Real-Time Millimeter-Accurate Underwater Pose Estimation via Tightly-Coupled Fusion of Vision and Optical Tracking</h4>
@@ -100,7 +100,8 @@ redirect_from:
   <article class="publication" id="tase">
   <h4>Acquisition-Aware Control Allocation for Close-Range ROV Visual Inspection</h4>
   <p class="pub-meta"><strong>Yuer Gao</strong>, T. Xu, Q. Liu, Y. Cai</p>
-  <p class="pub-meta">IEEE Transactions on Automation Science and Engineering · In revision</p>
+  <p class="pub-meta">IEEE Transactions on Automation Science and Engineering · In revision · <a href="https://arxiv.org/abs/2607.07139">Earlier preprint (arXiv)</a></p>
+  <p class="result">The July 2026 preprint reports a 67% reduction in target-region particle velocity compared with disturbance-unaware allocation, and a 98.5% reconstruction success rate across the evaluated trials (440 trials overall).</p>
 </article>
   <article class="publication" id="joe">
   <h4>Bidirectionally Coupled Global–Local Path Planning for 3D Underwater Navigation in Ocean Currents</h4>
@@ -157,9 +158,9 @@ redirect_from:
   <h2>Education &amp; Recognition</h2>
   <div class="two-col">
     <div><h3>Education</h3>
-      <p><strong>Ph.D., Smart Manufacturing</strong><br>HKUST (Guangzhou), 2023–2027 (expected)<br><span class="meta">Research: underwater robotic perception and autonomy.</span></p>
-      <p><strong>M.S., Control Science and Engineering</strong><br>Xi'an University of Technology, 2021–2023</p>
-      <p><strong>B.E., Automation</strong><br>Xi'an University of Technology, 2017–2021</p>
+      <p><strong>Ph.D. in Smart Manufacturing</strong><br>HKUST (Guangzhou), 2023–2027 (expected)<br><span class="meta">Research: underwater robotic perception and autonomy.</span></p>
+      <p><strong>Master's Degree in Control Science and Engineering</strong><br>Xi'an University of Technology, 2021–2023<br><span class="meta">Research-based program (academic degree).</span></p>
+      <p><strong>Bachelor of Engineering in Automation</strong><br>Xi'an University of Technology, 2017–2021</p>
     </div>
     <div><h3>Selected Recognition</h3>
       <p>National Scholarship · 2022</p>
@@ -176,7 +177,7 @@ redirect_from:
 
 <section id="contact">
   <h2>Contact</h2>
-  <p>I welcome conversations about research collaborations and postdoctoral opportunities.</p>
+  <p>I welcome conversations about research collaborations, postdoctoral opportunities, and industry research positions.</p>
   <p><a href="mailto:yuergao299@gmail.com">yuergao299@gmail.com</a></p>
 </section>
 <footer class="foot">© {{ site.time | date: '%Y' }} Yuer Gao</footer>
