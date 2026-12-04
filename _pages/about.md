@@ -1,11 +1,8 @@
 ---
-permalink: /
+permalink: /legacy/
 title: ""
 excerpt: "Yuer Gao — Marine Robotics Researcher"
 author_profile: true
-redirect_from:
-  - /about/
-  - /about.html
 ---
 
 <section class="profile-hero" aria-labelledby="postdoc-heading">
