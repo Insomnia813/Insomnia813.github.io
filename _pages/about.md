@@ -16,6 +16,7 @@ redirect_from:
     <p class="subtitle">Robotics, Perception and Autonomy</p>
     <p class="affiliation">Ph.D. Candidate, HKUST (Guangzhou)<br>Visiting HKUST, Hong Kong</p>
     <p class="tagline">Capturing reliable information in uncertain physical environments to inform embodied intelligence.</p>
+    <p class="intro-practice">My work spans robotic system integration, sensing and control, and physical experiments.</p>
     <div class="links"><a href="mailto:yuergao299@gmail.com">Email</a> <a href="https://scholar.google.com/citations?user=PwHsHYgAAAAJ">Google Scholar</a> <a href="https://github.com/Insomnia813">GitHub</a> <a href="/CV.pdf">CV</a> <a href="https://orcid.org/0000-0001-8004-123X">ORCID</a> <a href="https://www.linkedin.com/in/yuer-gao-a91938431">LinkedIn</a> <a href="https://www.researchgate.net/profile/Yuer-Gao">ResearchGate</a></div>
     <p class="availability">Open to postdoctoral and industry research positions from 2027.</p>
   </div>
@@ -26,7 +27,7 @@ redirect_from:
   <h2>Research</h2>
   <div class="research-copy">
     <p class="question">Perceiving through action.</p>
-    <p>I study how robots perceive and act in challenging physical environments, with underwater robotics as my primary domain.</p>
+    <p>I build and study robots that perceive and act in challenging physical environments, with underwater robotics as my primary domain.</p>
     <p>A central premise of my research is that a robot's actions shape the conditions under which it observes the world. Underwater, a robot's own thrusters can induce flow, resuspend sediment, and disturb the scene, compromising the very information it seeks to capture. I therefore investigate how robots can preserve scene integrity and improve information quality at the point of acquisition, rather than relying solely on post-hoc correction.</p>
     <p>Building on this perspective, my current research examines how robots can tell not only whether they have observed something accurately, but whether they have observed the right thing.</p>
     <p>My long-term goal is to understand how robots can perceive through action, preserve reliable physical information, and feed it back into embodied intelligence.</p>
@@ -47,24 +48,47 @@ redirect_from:
   <h2>Selected Research</h2>
   <article class="work-row">
   <img src="/images/33.gif" alt="Underwater visual localization" loading="lazy">
-  <div><h3>Robust perception and state estimation</h3><p>Vision–optical fusion and monocular localization under changing underwater visibility.</p><a href="#ral">IEEE RA-L</a> · <a href="#muloc">CASE</a></div>
+  <div><h3>Robust perception and state estimation</h3><p>Vision–optical fusion and monocular localization under changing underwater visibility.</p><p class="system-note">System work: camera and optical-tracking integration, real-time pose estimation, and controlled underwater experiments.</p><a href="#ral">IEEE RA-L</a> · <a href="#muloc">CASE</a></div>
 </article>
   <article class="work-row">
   <img src="/images/11.gif" alt="Disturbance-aware underwater reconstruction" loading="lazy">
-  <div><h3>Acquisition-aware autonomy</h3><p>Planning and control that account for the physical effects of robot motion on visual data collection.</p><a href="#tase">Control allocation</a> · <a href="#joe">Path planning</a></div>
+  <div><h3>Acquisition-aware autonomy</h3><p>Planning and control that account for the physical effects of robot motion on visual data collection.</p><p class="system-note">System work: over-actuated ROV integration, control allocation, and experimental evaluation of flow disturbance.</p><a href="#tase">Control allocation</a> · <a href="#joe">Path planning</a></div>
 </article>
   <article class="work-row">
   <img src="/images/rov_ground_station.png" alt="ROV ground station" loading="lazy">
-  <div><h3>Active perception and shared autonomy</h3><p>Multi-view spatial anchoring turns operator-referred targets into executable close-range inspection tasks.</p><a href="#oe">Ocean Engineering</a></div>
+  <div><h3>Active perception and shared autonomy</h3><p>Multi-view spatial anchoring turns operator-referred targets into executable close-range inspection tasks.</p><p class="system-note">System work: operator interaction, multi-view spatial anchoring, and closed-loop inspection experiments.</p><a href="#oe">Ocean Engineering</a></div>
 </article>
   <article class="work-row">
   <img src="/images/coralvlm_pipeline.png" alt="CoralVLM benchmark pipeline" loading="lazy">
   <div><h3>Task-oriented visual reasoning</h3><p>Investigating the relationship between visual understanding and actionable underwater inspection.</p></div>
 </article>
-  <article class="work-row">
-  <img src="/images/ocean_isaac_sim_1.png" alt="Ocean Isaac Sim environment" loading="lazy">
-  <div><h3>Robotic systems and simulation</h3><p>An integrated ROV research platform for simulation, telemetry, control, and real-world evaluation.</p></div>
-</article>
+
+</section>
+
+<section id="systems">
+  <h2>Systems &amp; Experimental Platforms</h2>
+  <p>My research is grounded in physical robotic systems. I work across hardware integration, sensor interfacing, control software, experimental design, and underwater testing, connecting algorithm development with real measurements.</p>
+  <div class="platform-list">
+    <article class="platform-entry">
+      <h3>Eight-thruster underwater ROV</h3>
+      <p>Integration of an over-actuated remotely operated vehicle with inertial sensing, depth sensing, and onboard imaging; control allocation, depth control, and controlled underwater experiments.</p>
+      <p class="system-note">Related research: <a href="#tase">Acquisition-aware control allocation</a>.</p>
+    </article>
+    <article class="platform-entry">
+      <h3>Underwater vision and optical-tracking testbed</h3>
+      <p>Experimental integration of camera observations and external optical tracking for real-time pose estimation, with quantitative evaluation in a controlled underwater testbed.</p>
+      <p class="system-note">Related research: <a href="#ral">IEEE RA-L</a> and <a href="#muloc">CASE</a>.</p>
+    </article>
+    <article class="platform-entry">
+      <h3>ROV ground station and shared autonomy</h3>
+      <p>Integration of operator interaction, visual perception, spatial target anchoring, and closed-loop robotic inspection in a physical experimental workflow.</p>
+      <p class="system-note">Related research: <a href="#oe">Ocean Engineering</a>. <a href="/images/rov_ground_station.png">Ground station image</a>.</p>
+    </article>
+    <article class="work-row">
+      <img src="/images/ocean_isaac_sim_1.png" alt="Ocean Isaac Sim underwater simulation environment" loading="lazy">
+      <div><h3>Ocean Isaac Sim and real-to-sim experiments</h3><p>Simulation environments for underwater perception and autonomy, with real-to-sim evaluation of visual conditions and robotic behavior.</p><p class="system-note">Connecting physical experiments with repeatable simulation.</p></div>
+    </article>
+  </div>
 </section>
 
 <section id="publications">
@@ -137,6 +161,27 @@ redirect_from:
   <p style="margin-top:18px"><a href="https://scholar.google.com/citations?user=PwHsHYgAAAAJ">All publications on Google Scholar</a></p>
 </section>
 
+<section id="mentoring">
+  <h2>Student Mentoring</h2>
+  <p>I mentor postgraduate students and support student teams in robotics research and technical competitions.</p>
+  <div class="two-col mentoring-grid">
+    <div>
+      <h3>Research mentoring</h3>
+      <ul class="service-list">
+        <li>One MPhil student</li>
+        <li>Two MSc students</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Competition mentoring</h3>
+      <ul class="service-list">
+        <li>Maker competition</li>
+        <li>MPhil selection competition</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section id="academic-service">
   <h2>Academic Service</h2>
   <div class="two-col">
@@ -159,8 +204,12 @@ redirect_from:
   <div class="two-col">
     <div><h3>Education</h3>
       <p><strong>Ph.D. in Smart Manufacturing</strong><br>HKUST (Guangzhou), 2023–2027 (expected)<br><span class="meta">Research: underwater robotic perception and autonomy.</span></p>
-      <p><strong>Master's Degree in Control Science and Engineering</strong><br>Xi'an University of Technology, 2021–2023<br><span class="meta">Research-based program (academic degree).</span></p>
-      <p><strong>Bachelor of Engineering in Automation</strong><br>Xi'an University of Technology, 2017–2021</p>
+      <div class="degree-path">
+        <h4>Xi'an University of Technology · 2017–2023</h4>
+        <p class="system-note">Integrated bachelor's-to-master's pathway</p>
+        <p><strong>Master's Degree in Control Science and Engineering</strong><br>2021–2023<br><span class="meta">Research-based program (academic degree).</span></p>
+        <p><strong>Bachelor of Engineering in Automation</strong><br>2017–2021</p>
+      </div>
     </div>
     <div><h3>Selected Recognition</h3>
       <p>National Scholarship · 2022</p>
