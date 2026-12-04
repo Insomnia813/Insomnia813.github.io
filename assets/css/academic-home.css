@@ -21,3 +21,13 @@ a{color:var(--iris);text-decoration:none;text-underline-offset:3px}a:hover{text-
 @media(max-width:650px){.academic-home{padding:30px 20px 44px}.academic-home .intro{grid-template-columns:minmax(0,1fr) 100px;gap:15px}.academic-home .portrait{width:100px}.academic-home .work-row{grid-template-columns:1fr;gap:12px}.academic-home .work-row img{max-width:340px}.academic-home .news li{grid-template-columns:84px minmax(0,1fr);gap:9px}.academic-home .two-col{grid-template-columns:1fr;gap:15px}.academic-home section{padding:26px 0}.academic-home h2{font-size:25px}.site-preview-nav{gap:10px 15px;padding:12px 20px}.site-preview-nav .wordmark{width:100%}}
 @media(max-width:365px){.academic-home .intro{grid-template-columns:1fr}.academic-home .portrait{grid-row:1;width:95px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Physical systems and student mentoring */
+.academic-home .intro-practice{font-size:15px;color:var(--muted);max-width:600px;margin-bottom:10px}
+.academic-home p.system-note{font-size:14px;line-height:1.6;color:var(--muted);margin:7px 0}
+.academic-home .platform-entry{padding:16px 0;border-bottom:1px solid var(--line)}
+.academic-home .platform-entry p{font-size:15px;margin:5px 0}
+.academic-home .degree-path{border-top:1px solid var(--line);padding-top:14px;margin-top:18px}
+.academic-home .degree-path h4{font-size:15px;font-weight:600;margin:0 0 5px}
+.academic-home .mentoring-grid{margin-top:18px}
+@media(max-width:800px){.site-preview-nav .wordmark{width:100%}.site-preview-nav{gap:10px 16px}}
