@@ -9,6 +9,7 @@ redirect_from:
   - /about.html
 ---
 
+{% assign media_paths = site.static_files | map: "path" %}
 <main class="academic-home">
 <header class="intro" id="about">
   <div>
@@ -55,7 +56,11 @@ redirect_from:
   <div><h3>Acquisition-aware autonomy</h3><p>Planning and control that account for the physical effects of robot motion on visual data collection.</p><p class="system-note">System work: over-actuated ROV integration, control allocation, and experimental evaluation of flow disturbance.</p><a href="#tase">Control allocation</a> · <a href="#joe">Path planning</a></div>
 </article>
   <article class="work-row">
+  {% if media_paths contains "/images/rov-ground-station-public.png" %}
+  <img src="/images/rov-ground-station-public.png" alt="ROV ground station and telemetry" loading="lazy">
+  {% else %}
   <img src="/images/rov_ground_station.png" alt="ROV ground station" loading="lazy">
+  {% endif %}
   <div><h3>Active perception and shared autonomy</h3><p>Multi-view spatial anchoring turns operator-referred targets into executable close-range inspection tasks.</p><p class="system-note">System work: operator interaction, multi-view spatial anchoring, and closed-loop inspection experiments.</p><a href="#oe">Ocean Engineering</a></div>
 </article>
   <article class="work-row">
@@ -73,6 +78,17 @@ redirect_from:
       <h3>Eight-thruster underwater ROV</h3>
       <p>Integration of an over-actuated remotely operated vehicle with inertial sensing, depth sensing, and onboard imaging; control allocation, depth control, and controlled underwater experiments.</p>
       <p class="system-note">Related research: <a href="#tase">Acquisition-aware control allocation</a>.</p>
+      <div class="evidence-grid">
+      {% if media_paths contains "/images/rov-mechanical-architecture.png" %}
+      <figure class="evidence-figure"><a href="/images/rov-mechanical-architecture.png"><img src="/images/rov-mechanical-architecture.png" alt="Exploded view showing thrusters, sealed housing, battery and control board" loading="lazy"></a><figcaption>Mechanical architecture and thruster arrangement.</figcaption></figure>
+      {% endif %}
+      {% if media_paths contains "/images/rov-electronic-architecture.png" %}
+      <figure class="evidence-figure"><a href="/images/rov-electronic-architecture.png"><img src="/images/rov-electronic-architecture.png" alt="Electronic architecture showing power distribution, MCU, sensors and communications" loading="lazy"></a><figcaption>Electronics, sensing, actuation and communication architecture.</figcaption></figure>
+      {% endif %}
+      {% if media_paths contains "/images/aquatic-platform-testing.png" %}
+      <figure class="evidence-figure"><a href="/images/aquatic-platform-testing.png"><img src="/images/aquatic-platform-testing.png" alt="Hands-on operation of a robotic platform in a water tank" loading="lazy"></a><figcaption>Hands-on aquatic platform testing.</figcaption></figure>
+      {% endif %}
+      </div>
     </article>
     <article class="platform-entry">
       <h3>Underwater vision and optical-tracking testbed</h3>
@@ -82,10 +98,17 @@ redirect_from:
     <article class="platform-entry">
       <h3>ROV ground station and shared autonomy</h3>
       <p>Integration of operator interaction, visual perception, spatial target anchoring, and closed-loop robotic inspection in a physical experimental workflow.</p>
-      <p class="system-note">Related research: <a href="#oe">Ocean Engineering</a>. <a href="/images/rov_ground_station.png">Ground station image</a>.</p>
+      <p class="system-note">Related research: <a href="#oe">Ocean Engineering</a>.</p>
+      {% if media_paths contains "/images/rov-ground-station-public.png" %}
+      <figure class="evidence-figure"><a href="/images/rov-ground-station-public.png"><img src="/images/rov-ground-station-public.png" alt="Ground station interface displaying depth, attitude, yaw rate and live video" loading="lazy"></a><figcaption>Real-time telemetry, live imaging and experiment logging. Network and login details have been obscured.</figcaption></figure>
+      {% endif %}
     </article>
     <article class="work-row">
+      {% if media_paths contains "/images/isaac-sim-workspace.png" %}
+      <a href="/images/isaac-sim-workspace.png"><img src="/images/isaac-sim-workspace.png" alt="Isaac Sim workspace with underwater robot and coral scene" loading="lazy"></a>
+      {% else %}
       <img src="/images/ocean_isaac_sim_1.png" alt="Ocean Isaac Sim underwater simulation environment" loading="lazy">
+      {% endif %}
       <div><h3>Ocean Isaac Sim and real-to-sim experiments</h3><p>Simulation environments for underwater perception and autonomy, with real-to-sim evaluation of visual conditions and robotic behavior.</p><p class="system-note">Connecting physical experiments with repeatable simulation.</p></div>
     </article>
   </div>
@@ -164,6 +187,9 @@ redirect_from:
 <section id="mentoring">
   <h2>Student Mentoring</h2>
   <p>I mentor postgraduate students and support student teams in robotics research and technical competitions.</p>
+  {% if media_paths contains "/images/student-team.jpg" %}
+      <figure class="evidence-figure"><a href="/images/student-team.jpg"><img src="/images/student-team.jpg" alt="Student team group photograph" loading="lazy"></a><figcaption>Student team activities and competition mentoring.</figcaption></figure>
+      {% endif %}
   <div class="two-col mentoring-grid">
     <div>
       <h3>Research mentoring</h3>
