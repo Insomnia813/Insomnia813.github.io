@@ -61,8 +61,13 @@ redirect_from:
       <p class="pub-meta">2026 preprint · Manuscript in revision</p>
       <h3>Acquisition-aware control allocation for close-range visual inspection</h3>
       <p>Accounts for thruster-induced disturbance during image acquisition to support underwater reconstruction.</p>
-      <a href="https://arxiv.org/abs/2607.07139">Earlier preprint</a> <a href="#tase">Manuscript details</a> <a href="{{ '/images/11.gif' | relative_url }}">Experiment demo</a>
+      <a href="https://arxiv.org/abs/2607.07139">Earlier preprint</a> <a href="#tase">Manuscript details</a>
     </div>
+    <details class="research-demo">
+      <summary>Play underwater reconstruction demo</summary>
+      <img src="{{ '/images/11.gif' | relative_url }}" alt="Disturbance-aware underwater reconstruction experiment" width="568" height="320" loading="lazy">
+      <a href="{{ '/images/11.gif' | relative_url }}">Open original GIF</a>
+    </details>
   </article>
   <p class="section-link"><a href="#publications">Full publication list</a></p>
 </section>
@@ -71,8 +76,7 @@ redirect_from:
   <h2>Research Projects</h2>
   <p>My research is grounded in physical robotic systems. I work across hardware integration, sensor interfacing, control software, experimental design, and underwater testing, connecting algorithm development with real measurements.</p>
   <div class="platform-list">
-    <article class="platform-entry">
-      <img class="project-image" src="{{ '/images/home-rov.jpg' | relative_url }}" alt="Diagram of the ROV hardware and deployment setup" loading="lazy">
+    <article class="platform-entry platform-feature">
       <h3>Eight-thruster underwater ROV</h3>
       <p>Integration of an over-actuated remotely operated vehicle with inertial sensing, depth sensing, and onboard imaging; control allocation, depth control, and controlled underwater experiments.</p>
       <p class="system-note">Related research: <a href="#tase">Acquisition-aware control allocation</a>.</p>
@@ -104,14 +108,19 @@ redirect_from:
     <article class="platform-entry">
       <h3>Underwater vision and optical-tracking testbed</h3>
       <p>Experimental integration of camera observations and external optical tracking for real-time pose estimation, with quantitative evaluation in a controlled underwater testbed.</p>
-      <p class="system-note">Related research: <a href="#ral">IEEE RA-L</a> and <a href="#muloc">CASE</a>. <a href="{{ '/images/33.gif' | relative_url }}">Localization demo</a>.</p>
+      <p class="system-note">Related research: <a href="#ral">IEEE RA-L</a> and <a href="#muloc">CASE</a>.</p>
+      <details class="research-demo">
+        <summary>Play underwater localization demo</summary>
+        <img src="{{ '/images/33.gif' | relative_url }}" alt="Underwater visual localization experiment" width="426" height="240" loading="lazy">
+        <a href="{{ '/images/33.gif' | relative_url }}">Open original GIF</a>
+      </details>
     </article>
     <article class="platform-entry">
       <h3>ROV ground station and shared autonomy</h3>
       <p>Integration of operator interaction, visual perception, spatial target anchoring, and closed-loop robotic inspection in a physical experimental workflow.</p>
       <p class="system-note">Related research: <a href="#oe">Ocean Engineering</a>.</p>
       {% if media_paths contains "/images/rov-ground-station-public.png" %}
-      <figure class="evidence-figure"><a href="{{ '/images/rov-ground-station-public.png' | relative_url }}"><img src="{{ '/images/rov-ground-station-public.png' | relative_url }}" alt="Ground station interface displaying depth, attitude, yaw rate and live video" loading="lazy"></a><figcaption>Real-time telemetry, live imaging and experiment logging. Network and login details have been obscured.</figcaption></figure>
+      <figure class="evidence-figure"><a href="{{ '/images/rov-ground-station-public.png' | relative_url }}"><img src="{{ '/images/rov-ground-station-public.png' | relative_url }}" alt="Ground station interface displaying depth, attitude, yaw rate and live video" loading="lazy"></a><figcaption>Real-time telemetry, live imaging and experiment logging.</figcaption></figure>
       {% endif %}
     </article>
   </div>
@@ -200,23 +209,25 @@ redirect_from:
 <section id="mentoring">
   <h2>Student Mentoring</h2>
   <p>I mentor postgraduate students and support student teams in robotics research and technical competitions.</p>
-  {% if media_paths contains "/images/student-team.jpg" %}
-      <figure class="evidence-figure"><a href="{{ '/images/student-team.jpg' | relative_url }}"><img src="{{ '/images/student-team.jpg' | relative_url }}" alt="Student team group photograph" loading="lazy"></a><figcaption>Student team activities and competition mentoring.</figcaption></figure>
-      {% endif %}
   <div class="two-col mentoring-grid">
-    <div>
-      <h3>Research mentoring</h3>
-      <ul class="service-list">
-        <li>One MPhil student</li>
-        <li>Two MSc students</li>
-      </ul>
-    </div>
-    <div>
-      <h3>Competition mentoring</h3>
-      <ul class="service-list">
-        <li>Maker competition</li>
-        <li>MPhil selection competition</li>
-      </ul>
+    {% if media_paths contains "/images/student-team.jpg" %}
+    <figure class="evidence-figure"><a href="{{ '/images/student-team.jpg' | relative_url }}"><img src="{{ '/images/student-team.jpg' | relative_url }}" alt="Student team group photograph" loading="lazy"></a><figcaption>Student team activities and competition mentoring.</figcaption></figure>
+    {% endif %}
+    <div class="mentoring-topics">
+      <div>
+        <h3>Research mentoring</h3>
+        <ul class="service-list">
+          <li>One MPhil student</li>
+          <li>Two MSc students</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Competition mentoring</h3>
+        <ul class="service-list">
+          <li>Maker competition</li>
+          <li>MPhil selection competition</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
