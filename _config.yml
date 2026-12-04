@@ -2,8 +2,8 @@
 #   网站基础信息
 # ==========================================================================
 
-title: "Yuer Gao's homepage"
-description: "Yuer Gao — robotics researcher building underwater embodied intelligence systems from algorithms to real-world deployment."
+title: "Yuer Gao | Robotics, Perception and Autonomy"
+description: "Yuer Gao — robotics researcher studying perception, active sensing and autonomy in challenging physical environments, with a focus on underwater robotics."
 
 # GitHub 仓库（仓库名要严格等于 username.github.io）
 repository: "Insomnia813/Insomnia813.github.io"
@@ -26,9 +26,6 @@ google_analytics_id:  # get from https://analytics.google.com/analytics/
 # ==========================================================================
 #   SEO 验证（可选）
 # ==========================================================================
-google_site_verification: ""
-bing_site_verification: ""
-baidu_site_verification: ""
 
 # ==========================================================================
 #   作者信息（左侧名片栏）
@@ -36,9 +33,9 @@ baidu_site_verification: ""
 author:
   name: "Yuer Gao"
   avatar: "images/profile.jpg"
-  bio: "Ph.D. Candidate @ HKUST (Guangzhou)<br><br><strong>Robotics Researcher</strong><br>Underwater Embodied Intelligence<br>Marine Robotics · Active Perception"
+  bio: "Ph.D. Candidate, HKUST (Guangzhou)<br>Robotics, Perception and Autonomy"
   employer: "HKUST (Guangzhou)"
-  location: "Hong Kong SAR"
+  location: "Visiting HKUST, Hong Kong"
 
   # 联系方式 / 社交链接（没有的留空即可）
   email: "yuergao299@gmail.com"   # ← 填你的邮箱
