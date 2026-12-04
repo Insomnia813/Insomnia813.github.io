@@ -10,7 +10,7 @@
   <meta property="og:image" content="https://insomnia813.github.io/images/profile.jpg">
   <meta property="og:image:alt" content="Portrait of Yuer Gao">
   <meta name="twitter:card" content="summary">
-  <meta name="theme-color" content="#FAF9F6">
+  <meta name="theme-color" content="#F4F8FA">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon-32x32.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon.png' | relative_url }}">
   <meta property="og:type" content="website">
@@ -19,17 +19,18 @@
   <link rel="stylesheet" href="{{ '/assets/css/academic-home.css' | relative_url }}">
 </head>
 <body>
-  <a class="skip-link" href="#about">Skip to content</a>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-preview-header">
     <nav class="site-preview-nav" aria-label="Main navigation">
       <a class="wordmark" href="#about">Yuer Gao</a>
-      <a href="#research">Research</a>
-      <a href="#selected-work">Selected Research</a>
-      <a href="#systems">Systems</a>
-      <a href="#publications">Publications</a>
-      <a href="#mentoring">Mentoring</a>
-      <a href="#academic-service">Service</a>
-      <a href="{{ '/CV.pdf' | relative_url }}">CV</a>
+      <div class="nav-links">
+        <a href="#research">Research</a>
+        <a href="#selected-work">Publications</a>
+        <a href="#systems">Projects</a>
+        <a href="#news">News</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cv" href="{{ '/CV.pdf' | relative_url }}">CV</a>
     </nav>
   </header>
   {{ content }}

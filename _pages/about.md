@@ -10,28 +10,110 @@ redirect_from:
 ---
 
 {% assign media_paths = site.static_files | map: "path" %}
-<main class="academic-home">
+<main class="academic-home" id="main-content">
 <header class="intro" id="about">
   <div>
     <h1>Yuer Gao</h1>
-    <p class="subtitle">Robotics, Perception and Autonomy</p>
+    <p class="subtitle">Underwater Robotics, Perception and Autonomy</p>
     <p class="affiliation">Ph.D. Candidate, HKUST (Guangzhou)<br>Visiting HKUST, Hong Kong</p>
-    <p class="tagline">Capturing reliable information in uncertain physical environments to inform embodied intelligence.</p>
+    <p class="tagline">I study how underwater robots can move, sense and inspect while preserving the quality of what they observe.</p>
     <p class="intro-practice">My work spans robotic system integration, sensing and control, and physical experiments.</p>
-    <div class="links"><a href="mailto:yuergao299@gmail.com">Email</a> <a href="https://scholar.google.com/citations?user=PwHsHYgAAAAJ">Google Scholar</a> <a href="https://github.com/Insomnia813">GitHub</a> <a href="/CV.pdf">CV</a> <a href="https://orcid.org/0000-0001-8004-123X">ORCID</a> <a href="https://www.linkedin.com/in/yuer-gao-a91938431">LinkedIn</a> <a href="https://www.researchgate.net/profile/Yuer-Gao">ResearchGate</a></div>
+    <div class="links"><a href="mailto:yuergao299@gmail.com">Email</a> <a href="https://scholar.google.com/citations?user=PwHsHYgAAAAJ">Google Scholar</a> <a href="https://github.com/Insomnia813">GitHub</a> <a href="{{ '/CV.pdf' | relative_url }}">CV</a> <a href="https://orcid.org/0000-0001-8004-123X">ORCID</a> <a href="https://www.linkedin.com/in/yuer-gao-a91938431">LinkedIn</a> <a href="https://www.researchgate.net/profile/Yuer-Gao">ResearchGate</a></div>
     <p class="availability">Open to postdoctoral and industry research positions from 2027.</p>
   </div>
-  <img class="portrait" src="/images/profile.jpg" alt="Portrait of Yuer Gao">
+  <img class="portrait" src="{{ '/images/home-profile.jpg' | relative_url }}" alt="Portrait of Yuer Gao">
 </header>
 
 <section id="research">
-  <h2>Research</h2>
+  <h2>Research Vision</h2>
   <div class="research-copy">
     <p class="question">Perceiving through action.</p>
     <p>I build and study robots that perceive and act in challenging physical environments, with underwater robotics as my primary domain.</p>
     <p>A central premise of my research is that a robot's actions shape the conditions under which it observes the world. Underwater, a robot's own thrusters can induce flow, resuspend sediment, and disturb the scene, compromising the very information it seeks to capture. I therefore investigate how robots can preserve scene integrity and improve information quality at the point of acquisition, rather than relying solely on post-hoc correction.</p>
     <p>Building on this perspective, my current research examines how robots can tell not only whether they have observed something accurately, but whether they have observed the right thing.</p>
     <p>My long-term goal is to understand how robots can perceive through action, preserve reliable physical information, and feed it back into embodied intelligence.</p>
+  </div>
+</section>
+
+<section id="selected-work">
+  <h2>Selected Publications</h2>
+  <article class="work-row">
+    <img src="{{ '/images/home-coral.jpg' | relative_url }}" alt="Poster preview for the coral inspection research" loading="lazy">
+    <div>
+      <p class="pub-meta">Ocean Engineering · 2026</p>
+      <h3>Operator-guided ROV inspection via multi-view 3D anchoring</h3>
+      <p>Turns operator-referred coral targets into executable close-range inspection tasks using multi-view spatial anchoring.</p>
+      <a href="https://doi.org/10.1016/j.oceaneng.2026.127297">Paper / DOI</a> <a href="#oe">Citation</a>
+    </div>
+  </article>
+  <article class="work-row">
+    <img src="{{ '/images/home-perception.jpg' | relative_url }}" alt="Diagram of the underwater perception pipeline" loading="lazy">
+    <div>
+      <p class="pub-meta">IEEE Robotics and Automation Letters · 2026</p>
+      <h3>Real-time underwater pose estimation</h3>
+      <p>Tightly couples vision and optical tracking, achieving 5.65 mm position RMSE at 62 FPS in a controlled underwater testbed.</p>
+      <a href="https://doi.org/10.1109/LRA.2025.3641116">Paper / DOI</a> <a href="#ral">Citation</a>
+    </div>
+  </article>
+  <article class="work-row">
+    <img src="{{ '/images/home-disturbance.jpg' | relative_url }}" alt="Visualization from the disturbance-aware underwater inspection study" loading="lazy">
+    <div>
+      <p class="pub-meta">2026 preprint · Manuscript in revision</p>
+      <h3>Acquisition-aware control allocation for close-range visual inspection</h3>
+      <p>Accounts for thruster-induced disturbance during image acquisition to support underwater reconstruction.</p>
+      <a href="https://arxiv.org/abs/2607.07139">Earlier preprint</a> <a href="#tase">Manuscript details</a> <a href="{{ '/images/11.gif' | relative_url }}">Experiment demo</a>
+    </div>
+  </article>
+  <p class="section-link"><a href="#publications">Full publication list</a></p>
+</section>
+
+<section id="systems">
+  <h2>Research Projects</h2>
+  <p>My research is grounded in physical robotic systems. I work across hardware integration, sensor interfacing, control software, experimental design, and underwater testing, connecting algorithm development with real measurements.</p>
+  <div class="platform-list">
+    <article class="platform-entry">
+      <img class="project-image" src="{{ '/images/home-rov.jpg' | relative_url }}" alt="Diagram of the ROV hardware and deployment setup" loading="lazy">
+      <h3>Eight-thruster underwater ROV</h3>
+      <p>Integration of an over-actuated remotely operated vehicle with inertial sensing, depth sensing, and onboard imaging; control allocation, depth control, and controlled underwater experiments.</p>
+      <p class="system-note">Related research: <a href="#tase">Acquisition-aware control allocation</a>.</p>
+      <div class="evidence-grid">
+      {% if media_paths contains "/images/rov-mechanical-architecture.png" %}
+      <figure class="evidence-figure"><a href="{{ '/images/rov-mechanical-architecture.png' | relative_url }}"><img src="{{ '/images/rov-mechanical-architecture.png' | relative_url }}" alt="Exploded view showing thrusters, sealed housing, battery and control board" loading="lazy"></a><figcaption>Mechanical architecture and thruster arrangement.</figcaption></figure>
+      {% endif %}
+      {% if media_paths contains "/images/rov-electronic-architecture.png" %}
+      <figure class="evidence-figure"><a href="{{ '/images/rov-electronic-architecture.png' | relative_url }}"><img src="{{ '/images/rov-electronic-architecture.png' | relative_url }}" alt="Electronic architecture showing power distribution, MCU, sensors and communications" loading="lazy"></a><figcaption>Electronics, sensing, actuation and communication architecture.</figcaption></figure>
+      {% endif %}
+      {% if media_paths contains "/images/aquatic-platform-testing.png" %}
+      <figure class="evidence-figure"><a href="{{ '/images/aquatic-platform-testing.png' | relative_url }}"><img src="{{ '/images/aquatic-platform-testing.png' | relative_url }}" alt="Hands-on operation of a robotic platform in a water tank" loading="lazy"></a><figcaption>Hands-on aquatic platform testing.</figcaption></figure>
+      {% endif %}
+      </div>
+    </article>
+    <article class="platform-entry">
+      {% if media_paths contains "/images/isaac-sim-workspace.png" %}
+      <a href="{{ '/images/isaac-sim-workspace.png' | relative_url }}"><img class="project-image" src="{{ '/images/isaac-sim-workspace.png' | relative_url }}" alt="Isaac Sim workspace with underwater robot and coral scene" loading="lazy"></a>
+      {% else %}
+      <img class="project-image" src="{{ '/images/home-sim.jpg' | relative_url }}" alt="Ocean Isaac Sim underwater simulation environment" loading="lazy">
+      {% endif %}
+      <div><h3>Ocean Isaac Sim and real-to-sim experiments</h3><p>Simulation environments for underwater perception and autonomy, with real-to-sim evaluation of visual conditions and robotic behavior.</p><p class="system-note">Connecting physical experiments with repeatable simulation.</p></div>
+    </article>
+    <article class="platform-entry">
+      <img class="project-image" src="{{ '/images/home-coralvlm.jpg' | relative_url }}" alt="CoralVLM benchmark pipeline" loading="lazy">
+      <h3>Task-oriented visual reasoning</h3>
+      <p>Investigating how visual understanding can support actionable underwater inspection.</p>
+    </article>
+    <article class="platform-entry">
+      <h3>Underwater vision and optical-tracking testbed</h3>
+      <p>Experimental integration of camera observations and external optical tracking for real-time pose estimation, with quantitative evaluation in a controlled underwater testbed.</p>
+      <p class="system-note">Related research: <a href="#ral">IEEE RA-L</a> and <a href="#muloc">CASE</a>. <a href="{{ '/images/33.gif' | relative_url }}">Localization demo</a>.</p>
+    </article>
+    <article class="platform-entry">
+      <h3>ROV ground station and shared autonomy</h3>
+      <p>Integration of operator interaction, visual perception, spatial target anchoring, and closed-loop robotic inspection in a physical experimental workflow.</p>
+      <p class="system-note">Related research: <a href="#oe">Ocean Engineering</a>.</p>
+      {% if media_paths contains "/images/rov-ground-station-public.png" %}
+      <figure class="evidence-figure"><a href="{{ '/images/rov-ground-station-public.png' | relative_url }}"><img src="{{ '/images/rov-ground-station-public.png' | relative_url }}" alt="Ground station interface displaying depth, attitude, yaw rate and live video" loading="lazy"></a><figcaption>Real-time telemetry, live imaging and experiment logging. Network and login details have been obscured.</figcaption></figure>
+      {% endif %}
+    </article>
   </div>
 </section>
 
@@ -45,77 +127,8 @@ redirect_from:
   </ul>
 </section>
 
-<section id="selected-work">
-  <h2>Selected Research</h2>
-  <article class="work-row">
-  <img src="/images/33.gif" alt="Underwater visual localization" loading="lazy">
-  <div><h3>Robust perception and state estimation</h3><p>Vision–optical fusion and monocular localization under changing underwater visibility.</p><p class="system-note">System work: camera and optical-tracking integration, real-time pose estimation, and controlled underwater experiments.</p><a href="#ral">IEEE RA-L</a> · <a href="#muloc">CASE</a></div>
-</article>
-  <article class="work-row">
-  <img src="/images/11.gif" alt="Disturbance-aware underwater reconstruction" loading="lazy">
-  <div><h3>Acquisition-aware autonomy</h3><p>Planning and control that account for the physical effects of robot motion on visual data collection.</p><p class="system-note">System work: over-actuated ROV integration, control allocation, and experimental evaluation of flow disturbance.</p><a href="#tase">Control allocation</a> · <a href="#joe">Path planning</a></div>
-</article>
-  <article class="work-row">
-  {% if media_paths contains "/images/rov-ground-station-public.png" %}
-  <img src="/images/rov-ground-station-public.png" alt="ROV ground station and telemetry" loading="lazy">
-  {% else %}
-  <img src="/images/rov_ground_station.png" alt="ROV ground station" loading="lazy">
-  {% endif %}
-  <div><h3>Active perception and shared autonomy</h3><p>Multi-view spatial anchoring turns operator-referred targets into executable close-range inspection tasks.</p><p class="system-note">System work: operator interaction, multi-view spatial anchoring, and closed-loop inspection experiments.</p><a href="#oe">Ocean Engineering</a></div>
-</article>
-  <article class="work-row">
-  <img src="/images/coralvlm_pipeline.png" alt="CoralVLM benchmark pipeline" loading="lazy">
-  <div><h3>Task-oriented visual reasoning</h3><p>Investigating the relationship between visual understanding and actionable underwater inspection.</p></div>
-</article>
-
-</section>
-
-<section id="systems">
-  <h2>Systems &amp; Experimental Platforms</h2>
-  <p>My research is grounded in physical robotic systems. I work across hardware integration, sensor interfacing, control software, experimental design, and underwater testing, connecting algorithm development with real measurements.</p>
-  <div class="platform-list">
-    <article class="platform-entry">
-      <h3>Eight-thruster underwater ROV</h3>
-      <p>Integration of an over-actuated remotely operated vehicle with inertial sensing, depth sensing, and onboard imaging; control allocation, depth control, and controlled underwater experiments.</p>
-      <p class="system-note">Related research: <a href="#tase">Acquisition-aware control allocation</a>.</p>
-      <div class="evidence-grid">
-      {% if media_paths contains "/images/rov-mechanical-architecture.png" %}
-      <figure class="evidence-figure"><a href="/images/rov-mechanical-architecture.png"><img src="/images/rov-mechanical-architecture.png" alt="Exploded view showing thrusters, sealed housing, battery and control board" loading="lazy"></a><figcaption>Mechanical architecture and thruster arrangement.</figcaption></figure>
-      {% endif %}
-      {% if media_paths contains "/images/rov-electronic-architecture.png" %}
-      <figure class="evidence-figure"><a href="/images/rov-electronic-architecture.png"><img src="/images/rov-electronic-architecture.png" alt="Electronic architecture showing power distribution, MCU, sensors and communications" loading="lazy"></a><figcaption>Electronics, sensing, actuation and communication architecture.</figcaption></figure>
-      {% endif %}
-      {% if media_paths contains "/images/aquatic-platform-testing.png" %}
-      <figure class="evidence-figure"><a href="/images/aquatic-platform-testing.png"><img src="/images/aquatic-platform-testing.png" alt="Hands-on operation of a robotic platform in a water tank" loading="lazy"></a><figcaption>Hands-on aquatic platform testing.</figcaption></figure>
-      {% endif %}
-      </div>
-    </article>
-    <article class="platform-entry">
-      <h3>Underwater vision and optical-tracking testbed</h3>
-      <p>Experimental integration of camera observations and external optical tracking for real-time pose estimation, with quantitative evaluation in a controlled underwater testbed.</p>
-      <p class="system-note">Related research: <a href="#ral">IEEE RA-L</a> and <a href="#muloc">CASE</a>.</p>
-    </article>
-    <article class="platform-entry">
-      <h3>ROV ground station and shared autonomy</h3>
-      <p>Integration of operator interaction, visual perception, spatial target anchoring, and closed-loop robotic inspection in a physical experimental workflow.</p>
-      <p class="system-note">Related research: <a href="#oe">Ocean Engineering</a>.</p>
-      {% if media_paths contains "/images/rov-ground-station-public.png" %}
-      <figure class="evidence-figure"><a href="/images/rov-ground-station-public.png"><img src="/images/rov-ground-station-public.png" alt="Ground station interface displaying depth, attitude, yaw rate and live video" loading="lazy"></a><figcaption>Real-time telemetry, live imaging and experiment logging. Network and login details have been obscured.</figcaption></figure>
-      {% endif %}
-    </article>
-    <article class="work-row">
-      {% if media_paths contains "/images/isaac-sim-workspace.png" %}
-      <a href="/images/isaac-sim-workspace.png"><img src="/images/isaac-sim-workspace.png" alt="Isaac Sim workspace with underwater robot and coral scene" loading="lazy"></a>
-      {% else %}
-      <img src="/images/ocean_isaac_sim_1.png" alt="Ocean Isaac Sim underwater simulation environment" loading="lazy">
-      {% endif %}
-      <div><h3>Ocean Isaac Sim and real-to-sim experiments</h3><p>Simulation environments for underwater perception and autonomy, with real-to-sim evaluation of visual conditions and robotic behavior.</p><p class="system-note">Connecting physical experiments with repeatable simulation.</p></div>
-    </article>
-  </div>
-</section>
-
 <section id="publications">
-  <h2>Publications</h2>
+  <h2>Full Publication List</h2>
   <h3 class="group">First-author publications</h3>
   <article class="publication" id="oe">
   <h4>A Vision-Based Operator-Guided Framework for Close-Range ROV Inspection of Coral Colonies via Multi-View 3D Anchoring</h4>
@@ -181,14 +194,14 @@ redirect_from:
   <p class="pub-meta">T. Xu, <strong>Y. Gao</strong>, Y. Cai</p>
   <p class="pub-meta">International Conference on Flexible Automation and Intelligent Manufacturing (FAIM), 2024 · <a href="https://doi.org/10.1007/978-3-031-74485-3_32">Paper / DOI</a></p>
 </article>
-  <p style="margin-top:18px"><a href="https://scholar.google.com/citations?user=PwHsHYgAAAAJ">All publications on Google Scholar</a></p>
+  <p class="section-link"><a href="https://scholar.google.com/citations?user=PwHsHYgAAAAJ">All publications on Google Scholar</a></p>
 </section>
 
 <section id="mentoring">
   <h2>Student Mentoring</h2>
   <p>I mentor postgraduate students and support student teams in robotics research and technical competitions.</p>
   {% if media_paths contains "/images/student-team.jpg" %}
-      <figure class="evidence-figure"><a href="/images/student-team.jpg"><img src="/images/student-team.jpg" alt="Student team group photograph" loading="lazy"></a><figcaption>Student team activities and competition mentoring.</figcaption></figure>
+      <figure class="evidence-figure"><a href="{{ '/images/student-team.jpg' | relative_url }}"><img src="{{ '/images/student-team.jpg' | relative_url }}" alt="Student team group photograph" loading="lazy"></a><figcaption>Student team activities and competition mentoring.</figcaption></figure>
       {% endif %}
   <div class="two-col mentoring-grid">
     <div>
@@ -254,6 +267,7 @@ redirect_from:
   <h2>Contact</h2>
   <p>I welcome conversations about research collaborations, postdoctoral opportunities, and industry research positions.</p>
   <p><a href="mailto:yuergao299@gmail.com">yuergao299@gmail.com</a></p>
+  <p class="links"><a href="{{ '/CV.pdf' | relative_url }}">CV</a> <a href="https://scholar.google.com/citations?user=PwHsHYgAAAAJ">Google Scholar</a> <a href="https://github.com/Insomnia813">GitHub</a> <a href="https://www.linkedin.com/in/yuer-gao-a91938431">LinkedIn</a></p>
 </section>
 <footer class="foot">© {{ site.time | date: '%Y' }} Yuer Gao</footer>
 </main>
